@@ -1,0 +1,22 @@
+#countlabel {
+    font-size: 10em;
+    color:black;
+    display: block;
+    text-align: center;
+}
+#mydiv {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.buttons {
+    font-size: 1.5em;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    color: white;
+    background-color: hsl(0, 0%, 2%);
+}
+.buttons:hover {
+    background-color: hsl(0, 95%, 56%);
+}
